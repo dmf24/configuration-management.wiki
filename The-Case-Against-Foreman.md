@@ -6,13 +6,13 @@ We, WARP DevOps, are heavily invested in using The Foreman provisioning applicat
 
 I've been an administrator of PXE boot environments for 13 years, and while every one had its issues (multiple/stale DHCP processes was always fun), Foreman is easily the worst value in terms of cost (time and toil) vs benefits(automation, coordination).  And I make that assessment before counting whatever time Bhanu spends doing most of the maintenance on it.
 
-I'd have preferred not to spend the time to write a 4,000 word argument.  I have been pointing out Foreman's problems for a long time.  But it seems it is necessary to make a more comprehensive case.  Expanding the role of Foreman is a very bad idea that we, certainly I, will definitely regret.
+I'd have preferred not to spend the time to write a 4,000 word argument.  I have been pointing out Foreman's problems for a long time.  But it seems it is necessary to make a more comprehensive case.  Expanding the role of Foreman is a very bad idea that we, certainly I, will definitely regret.  It might seem like a slightly easier path today, but the hassles and headaches of long-term commitment are not worth it.
 
 ### Strong Coupling and Weak Cohesion.
 
 A key problem with Foreman, and the main architectural reason why this week has been a disaster for me, is that it introduces unnecessary coupling between components of the infrastructure, creating a complex single point of failure that brings down the entire workflow.  Although the application itself has a modular design, from an infrastructure standpoint it is effectively one monolithic service.
 
-Although sometimes unavoidable, [strong coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)) and [weak cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) are traits generally associated with poorly designed systems.  Coupled features in Foreman include (but are not limited to):
+Although sometimes unavoidable, [strong coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)) and [weak cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) are traits generally associated with poorly designed systems.  Coupled components of Foreman include (but are not limited to):
 
 - DNS checker
 - DNS/DHCP updater
