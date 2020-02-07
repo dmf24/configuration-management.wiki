@@ -4,7 +4,9 @@
 
 We, WARP DevOps, are heavily invested in using The Foreman provisioning application.  It has been in service now for over 3 years, and in my opinion works well enough that it's not worth taking the effort to throw out and replace entirely.  However, I strongly believe that increasing the scope and role of this tool, such as for management of cloud provisioning, is a **grave mistake**.  A frustrating week blocked on resolving tedious issues with Foreman has motivated me to document and explain the fundamental deficiencies and problems with this tool and why we should be limiting its role not expanding it.  We should use Terraform (or something similar) for cloud infrastructure and eventually even on-site Virtual Machine provisioning.  I predict it will be a far better experience than trying to force an unsuitable tool like Foreman into this role.
 
-I've been an administrator of PXE boot environments for 13 years, and while every one had its issues (multiple/stale DHCP processes was always fun), Foreman is easily the worst value in terms of cost (time and toil) vs benefits(automation, coordination).  And that's before counting whatever time Bhanu spends doing most of the maintenance on it.  I think expanding the role of Foreman is a very bad idea that we(certainly I) will definitely regret.
+I've been an administrator of PXE boot environments for 13 years, and while every one had its issues (multiple/stale DHCP processes was always fun), Foreman is easily the worst value in terms of cost (time and toil) vs benefits(automation, coordination).  And I make that assessment before counting whatever time Bhanu spends doing most of the maintenance on it.
+
+I'd have preferred not to spend the time to write a 4,000 word argument.  I have been pointing out Foreman's problems for a long time.  But it seems it is necessary to make a more comprehensive case.  Expanding the role of Foreman is a very bad idea that we, certainly I, will definitely regret.
 
 ### Strong Coupling and Weak Cohesion.
 
